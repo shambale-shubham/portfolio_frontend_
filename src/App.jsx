@@ -70,7 +70,7 @@ function App() {
           <div className="hero-visual">
             <div className="portrait-frame">
               <div className="portrait-inner">
-                <img src="/IMG_20261208_181002.jpg" alt="Shubham Shambale" onError={(e) => { e.currentTarget.style.display = 'none' }} />
+                <img src="/IMG-20261114-WA0003(1).jpg" alt="Shubham Shambale" onError={(e) => { e.currentTarget.style.display = 'none' }} />
                 <div className="initials-fallback">SS<span>✳</span></div>
               </div>
             </div>
