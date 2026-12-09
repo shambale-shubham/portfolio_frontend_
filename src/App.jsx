@@ -10,7 +10,7 @@ const API_URL = (import.meta.env.VITE_API_URL || 'https://portfolio-backend-r0mz
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [dark, setDark] = useState(false)
+  const [dark, setDark] = useState(true)
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
   const [formState, setFormState] = useState({ loading: false, message: '', error: false })
   const nav = ['About', 'Journey', 'Projects', 'Contact']
