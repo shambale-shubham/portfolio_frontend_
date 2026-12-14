@@ -138,7 +138,7 @@ function App() {
           <div className="contact-heading"><h2>Let's work<br/><span>together.</span></h2><p>Have an idea, opportunity or just want to talk about development? Send me a message.</p></div>
           <div className="contact-grid">
             <form className="contact-form" onSubmit={submitContact}>
-              <div className="form-row"><label>Your name<input required maxLength="80" value={form.name} onChange={e => setForm({...form, name:e.target.value})} placeholder="Enter your name"/></label><label>Email address<input required type="email" maxLength="160" value={form.email} onChange={e => setForm({...form, email:e.target.value})} placeholder="you@example.com"/></label></div>
+              <div className="form-row"><label>Your name<input required maxLength="80" value={form.name} onChange={e => setForm({...form, name:e.target.value})} placeholder="Enter your name"/></label><label>Email address<input required type="email" maxLength="160" value={form.email} onChange={e => setForm({...form, email:e.target.value})} placeholder=" your email"/></label></div>
               <label>Subject<input maxLength="120" value={form.subject} onChange={e => setForm({...form, subject:e.target.value})} placeholder="What's this about?"/></label>
               <label>Your message<textarea required rows="4" maxLength="2000" value={form.message} onChange={e => setForm({...form, message:e.target.value})} placeholder="Tell me about your idea..."/></label>
               <button className="btn btn-gradient send-btn" disabled={formState.loading}>{formState.loading ? 'Sending...' : 'Send message'} <Send size={15}/></button>
