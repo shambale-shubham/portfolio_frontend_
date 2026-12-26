@@ -61,7 +61,7 @@ export const projects = [
   subtitle: 'Women safety and emergency assistance platform',
   description: 'A safety-focused application designed to help women during emergencies through SOS alerts, live location sharing, emergency contacts and quick access to safety assistance.',
   tags: ['React', 'Node.js', 'Express', 'MongoDB'],
-  status: 'Project concept',
+  status: 'In development',
   symbol: 'S',
   theme: 'pink',
   link: '',
